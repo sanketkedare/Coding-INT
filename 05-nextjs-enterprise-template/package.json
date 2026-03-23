@@ -1,0 +1,26 @@
+{
+  "name": "05-nextjs-enterprise-template",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "react": "^19.2.4",
+    "react-dom": "^19.2.4",
+    "next": "^16.2.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "@types/node": "^20.12.7",
+    "@types/react": "^19.2.14",
+    "@types/react-dom": "^19.2.3",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^4.2.2",
+    "eslint": "^9.2.0",
+    "eslint-config-next": "^16.2.0"
+  }
+}

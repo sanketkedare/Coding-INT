@@ -1,0 +1,13 @@
+{
+  "name": "01-core-javascript-utils",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Core JavaScript Logic Interview Boilerplate",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
